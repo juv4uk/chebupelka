@@ -114,3 +114,5 @@ func = {"bash": run_bash, "read_file": read_file}.get(name)  # додати фу
 Цей репозиторій є форком [alexey-goloburdin/chebupelka](https://github.com/alexey-goloburdin/chebupelka). Оригінальний задум і успадкований код не стають нашими через локальне зберігання чи зміни; для них зберігаються upstream copyright, ліцензія й notices. Тому кореневий LICENSE цього репозиторію не оголошує весь форк ВОЛЬНІСТЮ.
 
 Нові оригінальні внески, створені спеціально для цього проєкту й юридично відокремлені від upstream-коду, мають іти під ВОЛЬНІСТЮ з явною фіксацією точного файлового scope та походження. До перевірки такого scope не приписувати ВОЛЬНІСТЬ наявним файлам і не видаляти upstream notices. Повні правила: [VOLNOST-POLICY.md](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOST-AND-AUTHORSHIP.md).
+
+Історичні машинні записи співавторства в Git відкликані й зафіксовані в [реєстрі корекцій атрибуції](https://github.com/juv4uk/pravda/blob/master/docs/AUTHORSHIP-CORRECTIONS-2026-12-23.md). Це не змінює авторство первісного проєкту, права його автора чи upstream-умови.

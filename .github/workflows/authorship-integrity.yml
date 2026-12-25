@@ -43,7 +43,7 @@ jobs:
 
           is_machine_identity() {
             printf '%s\n' "$1" | grep -Eiq \
-              '(^|[^[:alnum:]])(claude[[:space:]]+(sonnet|opus|haiku)|anthropic|chatgpt|openai|codex|copilot|gemini|cursor|junie|jetbrains|windsurf|codeium|devin|aider|cline|roo[ -]?code|open[ -]?code|opencode|sourcegraph|cody|tabnine|amazon[ -]?q|deepseek|qwen|mistral|grok|agent|bot)([^[:alnum:]]|$)|noreply@anthropic\.com|agents?@[^[:space:]>]*|agent@localhost|bot@localhost|@[^[:space:]>]*(\.invalid|\.local)|github-actions\[bot\]|dependabot\[bot\]|renovate\[bot\]'
+              '[ -]agent[[:space:]]*<|@[^[:space:]>]*\.invalid|@volnosti\.local|(^|[^[:alnum:]])(claude[[:space:]]+(sonnet|opus|haiku)|anthropic|chatgpt|openai|codex|copilot|gemini|cursor|junie|jetbrains|windsurf|codeium|devin|aider|cline|roo[ -]?code|open[ -]?code|opencode|sourcegraph|cody|tabnine|amazon[ -]?q|deepseek|qwen|mistral|grok|agent|bot)([^[:alnum:]]|$)|noreply@anthropic\.com|agents?@[^[:space:]>]*|agent@localhost|bot@localhost|@[^[:space:]>]*(\.invalid|\.local)|github-actions\[bot\]|dependabot\[bot\]|renovate\[bot\]'
           }
 
           failed=0
